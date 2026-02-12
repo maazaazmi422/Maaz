@@ -1,0 +1,5 @@
+console.log("NAME : Maaz Azmi")
+console.log("SECTION : 6B8")
+console.log("COURSE : B.TECH")
+console.log("BRANCH : CSE")
+console.log("ROLL : 13")
